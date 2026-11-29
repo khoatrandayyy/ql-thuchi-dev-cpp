@@ -1,0 +1,12 @@
+1001|1|Luong|2200000.00|2026-10-03|Luong lam them thang 10|0
+1002|2|Hoc tap|180000.00|2026-10-10|Mua sach tham khao|0
+1003|2|Di chuyen|65000.00|2026-10-24|Ve xe huy|1
+1004|1|Luong|2500000.00|2026-11-02|Luong lam them thang 11|0
+1005|2|An uong|120000.00|2026-11-03|Com trua|0
+1006|2|Di chuyen|80000.00|2026-11-06|Do xang|0
+1007|1|Tro cap|300000.00|2026-11-08|Tien tieu vat|0
+1008|2|Hoc tap|350000.00|2026-11-12|Sach va tai lieu|0
+1009|2|An uong|180000.00|2026-11-16|Mua thuc pham|0
+1010|2|Giai tri|70000.00|2026-11-20|Ve xem phim|0
+1011|2|An uong|60000.00|2026-11-22|Hoa don nhap nham|1
+1012|1|Thuong|150000.00|2026-11-26|Thuong hoan thanh cong viec|0
